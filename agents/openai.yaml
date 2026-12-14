@@ -1,0 +1,13 @@
+interface:
+  display_name: Design Intelligence
+  short_description: 独立完成界面诊断、设计优化与验证，按需使用原则和项目规范
+  default_prompt: 使用 $design-intelligence 优化当前项目的 UI/UX；先理解核心任务和现有风格，再定位问题、执行授权修改并报告验证证据。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
