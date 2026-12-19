@@ -20,6 +20,9 @@
 | [Miller 1956：The Magical Number Seven, Plus or Minus Two](https://psychclassics.yorku.ca/Miller/) | 原始论文公开转载；区分记忆、判断和组块 |
 | [Cowan 2010：The Magical Mystery Four](https://pmc.ncbi.nlm.nih.gov/articles/PMC2864034/) | 原始论文作者稿；说明容量估计与任务条件的关系 |
 | [Nielsen：Response Times — The 3 Important Limits](https://www.nngroup.com/articles/response-times-3-important-limits/) | 补充不同响应情境；不是统一动画时长标准 |
+| [Vercel：Web Interface Guidelines](https://vercel.com/design/guidelines) | Web 界面工程与代码审查清单；快照收录于 [references/vercel-web-interface-guidelines.md](vercel-web-interface-guidelines.md) |
+| [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | `command.md` 上游快照（Commit `434b7f91364665f2f733b310ec54809bf8f37937`，MIT License） |
+| [vercel-labs/agent-skills · web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | 配套 Agent Skill 入口，引用同一份上游 `command.md` 规则快照 |
 
 ## 重点修订和误用边界
 
