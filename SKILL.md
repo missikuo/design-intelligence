@@ -36,6 +36,7 @@ description: "Improve UI/UX for apps and websites: audit screenshots, refine vis
 - 控件、反馈、状态与恢复：读 [交互与反馈](references/interaction.md)。
 - 功能取舍、流程与研究假设：读 [产品取舍](references/product-judgment.md)。
 - 细节打磨、反模板化、可访问性与验收：读 [质量检查](references/quality-checks.md)。
+- Web UI 代码规范审查（无障碍、焦点、表单、动效、排版、性能、国际化与水合安全）：读 [Vercel Web Interface Guidelines](references/vercel-web-interface-guidelines.md)。
 - 查证出处、区分改编与原文、扩展知识：读 [来源与边界](references/sources.md)。
 
 将设计原则视为有适用条件的启发；将明确的用户需求、项目约束及适用标准作为约束。不要用古腾堡图表固定主按钮位置，不要把米勒定律变成菜单项上限，不要用固定比例或毫秒值证明设计必然优秀。
