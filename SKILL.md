@@ -1,6 +1,6 @@
 ---
 name: design-intelligence
-description: "Improve UI/UX for apps and websites: audit screenshots, refine visual hierarchy and interaction, design screens, or create project design guidelines. Use for 提升界面设计、优化交互、去掉模板感、审查页面 or 建立设计规范. Select relevant principles, preserve product intent, implement authorized changes, and verify with available evidence. Do not trigger for backend-only tasks or treat aesthetic preferences as universal rules. Self-contained; no external wiki, account, connector, or framework required."
+description: "Improve UI/UX for apps and websites: audit screenshots, run UI code review and accessibility checks, refine visual hierarchy and interaction, design screens, or create project design guidelines. Use for 提升界面设计、优化交互、去掉模板感、审查页面、前端代码审查、无障碍 or 建立设计规范. Select relevant principles, preserve product intent, implement authorized changes, and verify with available evidence. Do not trigger for backend-only tasks or treat aesthetic preferences as universal rules. Self-contained; no external wiki, account, connector, or framework required."
 ---
 
 # Design Intelligence
@@ -10,7 +10,7 @@ description: "Improve UI/UX for apps and websites: audit screenshots, refine vis
 ## 1. 确定任务与可用证据
 
 - 从请求、项目说明和现有文件确认：产品/页面、平台、主要用户任务、当前问题、必须保留的功能与风格。
-- 遵守当前任务及适用的项目指令；有 `design-guidelines.md`、设计变量或组件规范时先读取。尊重已明确的用户偏好，不把某个项目的配色推广到其他项目。
+- 遵守当前任务及适用的项目指令；有 `DESIGN.md`、`design-guidelines.md`、设计变量或组件规范时先读取。尊重已明确的用户偏好，不把某个项目的配色推广到其他项目。
 - 优先查看实际页面、截图、设计稿或相关组件。区分用户提供的事实、代码中观察到的事实、运行中观察到的事实与待验证假设。
 - 已有信息足够就行动。缺少会实质改变方案的关键信息时，只询问最小必要问题；一般细节采用明确、可逆的假设。
 - 截图只能支持可见状态的判断；不能据此断言点击热区、键盘顺序、加载行为、隐藏状态或真实用户表现。没有项目访问权限时提供可执行方案，不声称已修改。
