@@ -43,6 +43,7 @@ git clone https://github.com/missikuo/design-intelligence.git .agents/skills/des
 - [SKILL.md](SKILL.md)：核心执行流程与资料路由。
 - [references/principles-index.md](references/principles-index.md)：52 条设计原则的索引及来源。
 - [references/](references/)：四组原则操作卡、质量检查及来源说明。
+- [references/vercel-web-interface-guidelines.md](references/vercel-web-interface-guidelines.md)：Vercel Web Interface Guidelines 代码审查清单快照（MIT）。
 - [assets/](assets/)：设计简报、设计规范和审查模板，以及图标。
 - [agents/openai.yaml](agents/openai.yaml)：Agent 界面元数据。
 
@@ -50,4 +51,4 @@ git clone https://github.com/missikuo/design-intelligence.git .agents/skills/des
 
 设计原则是具有适用条件的启发式知识，而非强制布局规则。根据问题选择最相关的资料，不需要每次读取全部 52 条原则。无法运行或观察真实界面时，必须明确验证边界，不以虚构截图、性能数字或任意美感评分代替证据。
 
-参考小红书产品设计中心（RPDC）的 [52 Design Principles](https://rpdc.xiaohongshu.com/52-design-principles)。本仓库收录面向 Agent 的应用性改编，而非原文全文转载。具体来源和边界见 [references/sources.md](references/sources.md)。
+参考小红书产品设计中心（RPDC）的 [52 Design Principles](https://rpdc.xiaohongshu.com/52-design-principles)。本仓库收录面向 Agent 的应用性改编，而非原文全文转载。另外收录 Vercel Labs（MIT License）的 [Web Interface Guidelines](https://vercel.com/design/guidelines) 快照（见 [references/vercel-web-interface-guidelines.md](references/vercel-web-interface-guidelines.md)），用于 Web 前端代码审查；配套 Skill 见 [`vercel-labs/agent-skills`](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines)。具体来源和边界见 [references/sources.md](references/sources.md)。
