@@ -4,6 +4,7 @@
 
 - **适用场景**：审查 Web UI 代码（HTML、CSS、JSX/TSX 等）的无障碍、焦点状态、表单、动效、排版、图片、性能、导航与状态、触控交互、安全区、深色模式、国际化、水合安全、文案及常见反模式。
 - **使用方式**：按本次改动范围读取相关章节；需要输出代码审查结果时，可参考文末的 `file:line` 简洁格式。具体产品规范和用户明确要求优先于通用检查项。
+- **语言与输出口径**：`Content & Copy` 中的英文规则（如 Title Case、`&` 替代 `and`、英文引号）仅适用于英文界面；配合 [独立审查与人工收尾](quality-checks.md#独立审查与人工收尾) 使用时，在 `file:line` 输出前标注严重度，保持只读且不先夸奖。
 - **官方入口**：<https://vercel.com/design/guidelines>
 - **上游快照**：<https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md>
 - **Commit SHA**：`434b7f91364665f2f733b310ec54809bf8f37937`
@@ -11,9 +12,7 @@
 - **同步日期**：2026-12-19
 - **许可证**：MIT License（见文末声明）
 
-### Web Interface Guidelines
-
-Review these files for compliance: $ARGUMENTS
+## Web Interface Guidelines
 
 Read files, check against rules below. Output concise but comprehensive—sacrifice grammar for brevity. High signal-to-noise.
 
@@ -197,6 +196,7 @@ src/Modal.tsx:34 - "..." → "…"
 ```
 
 State issue + location. Skip explanation unless fix non-obvious. No preamble.
+
 ## Attribution & License
 
 Original guidelines and agent command by Vercel / Vercel Labs:
