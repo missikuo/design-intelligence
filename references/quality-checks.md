@@ -42,3 +42,5 @@
 优先处理核心任务阻断，再按影响范围、出现频率和置信度排序。解决本次明确目标并完成相关检查后结束；不要以“还可以更高级”无限扩展范围。
 
 辅助评审入口：[Nielsen Norman Group 可用性启发式](https://www.nngroup.com/articles/ten-usability-heuristics/)。用其检查反馈、控制、一致性、识别和错误恢复；不要把专家审查写成真实用户测试。
+
+针对 Web 前端代码层的细化审查（ARIA、焦点管理、表单属性、动效性能、图片尺寸、深色模式、国际化与水合安全），可配合读取 [Vercel Web Interface Guidelines](vercel-web-interface-guidelines.md)。
