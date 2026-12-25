@@ -32,6 +32,7 @@ description: "Improve UI/UX for apps and websites: audit screenshots, run UI cod
 使用下方问题路由选择资料；不确定读哪条时，再查 [原则索引](references/principles-index.md)。只读最相关的少量卡片；明确的局部改值可以跳过原则检索。不要为展示知识遍历所有原则。以下文件均相对于本 Skill 目录，不依赖外部 Wiki。
 
 - 层级、分组、布局与可发现性：读 [视觉布局](references/visual-layout.md)。
+- 字阶、字形、行高、断行、对齐或字体回退：读 [排版](references/typography.md)。
 - 选项、认知负担、信息组织：读 [认知与决策](references/cognition.md)。
 - 控件、反馈、状态与恢复：读 [交互与反馈](references/interaction.md)。
 - 功能取舍、流程与研究假设：读 [产品取舍](references/product-judgment.md)。

@@ -24,6 +24,11 @@
 | [vercel-labs/web-interface-guidelines](https://github.com/vercel-labs/web-interface-guidelines) | `command.md` 上游快照（Commit `434b7f91364665f2f733b310ec54809bf8f37937`，MIT License） |
 | [vercel-labs/agent-skills · web-design-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | 配套 Agent Skill 入口，引用同一份上游 `command.md` 规则快照 |
 
+| [Cuvii：字体排版](https://cuvii.dev/notes/zh/typography/) · [英文版](https://cuvii.dev/notes/typography/) | [排版卡](typography.md)的互动案例与作者取舍，2026-12-25 核对 |
+| [W3C：中文排版需求](https://www.w3.org/TR/clreq/) · [CSS Text](https://drafts.csswg.org/css-text-4/) · [CSS Fonts](https://drafts.csswg.org/css-fonts-4/) | 中文断行、字体匹配与加载机制 |
+| [CommonMark 0.31.2：列表](https://spec.commonmark.org/0.31.2/#list-items) · [GFM：表格](https://github.github.com/gfm/#tables-extension-) | 列表与表格的 Markdown 语义 |
+| [WCAG 2.2：文字间距](https://www.w3.org/WAI/WCAG22/Understanding/text-spacing.html) · [Microsoft：Windows 高 DPI](https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows) | 文字间距覆盖条件与系统缩放核对 |
+
 ## 重点修订和误用边界
 
 - **07 古腾堡图表：** 原文历史归因存在年代混淆，未继承起源故事；保留对信息均匀、阅读方向和视觉重量的条件限制。不以其决定所有按钮的位置。
